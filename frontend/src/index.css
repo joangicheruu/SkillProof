@@ -1,0 +1,139 @@
+/* ==============================
+   GENERAL STYLING
+================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+/* ==============================
+   LOGIN AND REGISTRATION PAGE
+================================= */
+
+.auth-background {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 16px;
+}
+
+.brand-name {
+  color: #4338ca;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+/* ==============================
+   BUTTONS
+================================= */
+
+.btn-primary {
+  background-color: #4338ca;
+  border-color: #4338ca;
+}
+
+.btn-primary:hover {
+  background-color: #3730a3;
+  border-color: #3730a3;
+}
+
+/* ==============================
+   FORM INPUTS
+================================= */
+
+.form-control,
+.form-select {
+  padding: 11px;
+}
+
+textarea.form-control {
+  resize: vertical;
+}
+
+/* ==============================
+   DASHBOARD
+================================= */
+
+.dashboard-background {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.dashboard-card {
+  max-width: 550px;
+  border-radius: 16px;
+}
+
+/* ==============================
+   CHALLENGE CARDS
+================================= */
+
+.challenge-card {
+  border-radius: 14px;
+  transition: transform 0.2s ease;
+}
+
+.challenge-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ==============================
+   GENERAL CARDS
+================================= */
+
+.card {
+  border-radius: 14px;
+}
+
+/* ==============================
+   BADGES
+================================= */
+
+.badge {
+  text-transform: capitalize;
+  padding: 7px 10px;
+}
+
+/* ==============================
+   RESPONSIVE STYLING
+================================= */
+
+@media (max-width: 576px) {
+  .auth-card {
+    max-width: 100%;
+  }
+
+  .dashboard-background main {
+    padding-top: 25px !important;
+  }
+}
+/* ==============================
+   CANDIDATE PORTFOLIO
+================================= */
+
+.portfolio-card {
+  border-radius: 14px;
+  transition: transform 0.2s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-4px);
+}
+
+.portfolio-card .alert {
+  border-radius: 10px;
+}
+
+.portfolio-card h5 {
+  color: #3730a3;
+}
